@@ -1,0 +1,23 @@
+body{
+    background-color:rgb(2, 2, 235); 
+    text-align: center;
+    background-image: url(../images/atomics.jpg);
+}
+h1{
+    background-color: aliceblue;
+    text-align: center;
+
+}
+
+#intro{
+    border-color: black;
+    border-width: 10px;
+    border-radius: 30px;
+    border-style: solid;
+    background-image: url(../images/atomics.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+#intro2{
+    text-align: center;
+}
